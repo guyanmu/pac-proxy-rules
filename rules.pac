@@ -58,7 +58,11 @@ function FindProxyForURL(url, host) {
         ".yhd.com", ".yihaodianimg.com", ".yinxiang.com", ".ykimg.com",
         ".youdao.com", ".youku.com", ".zealer.com", ".zhihu.com",
         ".zhimg.com", ".zimuzu.tv", ".zoho.com", ".apple.com",
-        ".icloud.com", ".me.com", ".aaplimg.com", ".cdn-apple.com"
+        ".icloud.com", ".me.com", ".aaplimg.com", ".cdn-apple.com",
+        ".douyin.com", ".douyinpic.com", ".douyinvod.com", ".douyincdn.com",
+        ".amemv.com", ".snssdk.com", ".toutiao.com", ".ixigua.com",
+        ".bytegoofy.com", ".bytedance.com", ".byteimg.com", ".bytecdn.cn",
+        ".huoshan.com", ".volcvideo.com", ".volces.com", ".zijieapi.com"
     ];
 
     for (let domain of directDomains) {
